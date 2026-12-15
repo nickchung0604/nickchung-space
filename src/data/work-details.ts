@@ -20,7 +20,7 @@ export const workDetails: Record<string, [string, string][]> = {
     ],
     [
       "Different routes to savings",
-      "Thinner steel addressed material consumption, cable optimization addressed the component specification, and semiconductor reclamation recovered value from existing components."
+      "Thinner steel addressed material consumption, cable optimization addressed the component specification, and IC/MOSFET PPV analysis and recovery addressed price variance and cost recovery."
     ],
     [
       "Reporting the result",
@@ -72,11 +72,11 @@ export const workDetails: Record<string, [string, string][]> = {
   "dell-supplier-billing-accuracy": [
     [
       "Scope of the project",
-      "The US$4M figure is a recovery of past overpayments. The records used here establish the recovered amount and recognition; they do not establish the exception rules, recovery schedule, or future control design."
+      "The CV describes benchmarking actual logistics costs against supplier charges, quantifying an approximately US$4M gap, and recovering it through negotiation."
     ],
     [
       "Recognition",
-      "Dell recognized the SBA project with a Winning Together award. The Greater China President Award was a separate team award."
+      "The CV lists Winning Together (SBA) separately from the logistics-cost recovery, and records the Greater China President’s Award in 2016."
     ]
   ],
   "sk-supplier-qualification": [
@@ -86,7 +86,7 @@ export const workDetails: Record<string, [string, string][]> = {
     ],
     [
       "Site assessment",
-      "The pre-audit workbook has separate sections for manufacturing capability, quality systems and development. My remit included quote analysis, volume consolidation and negotiations, and screening two to three backup suppliers per category. The annual 20% (KRW 10 billion) figure is the reported sourcing result."
+      "The pre-audit workbook has separate sections for manufacturing capability, quality systems and development. My remit included quote analysis, volume consolidation and negotiations, and screening two to three backup suppliers per category. The program reported 20% annual cost reduction and KRW 10 billion in cumulative savings; those figures describe the overall sourcing result. The engagement was concurrent with Intelove."
     ]
   ],
   "bcci-ai-partnership": [

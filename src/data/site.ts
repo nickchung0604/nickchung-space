@@ -10,8 +10,8 @@ export const site = {
   targetLocations: "Shanghai · Hong Kong · Shenzhen",
   profileImage: "/profile.jpg",
   current: {
-    role: "Product Lead — Phantova Technology · Venus",
-    desc: "Led product definition for Venus, a high-fidelity companion robot. Previously advised on an AI agent initiative for public-sector use in Hong Kong and SE Asia market expansion — applying 20 years of supply chain and operations expertise to AI-driven products.",
+    role: "Most Recent Role — Product Lead, Phantova Technology · Venus",
+    desc: "Most recently led Venus product definition from user research through R&D alignment and commercial validation, defining five interaction scenarios, first-generation scope, device requirements and after-sales estimates. Earlier, worked on Hong Kong AI partnership and Southeast Asia market expansion projects.",
   },
 };
 
@@ -33,25 +33,25 @@ export const pageMeta = {
 export const highlights = [
   { value: "$220M+", label: "Annual Spend Managed" },
   { value: "20", label: "Years in Supply Chain" },
-  { value: "₩10B", label: "Annual Cost Reduction (SK)" },
+  { value: "₩10B", label: "Cumulative Savings (SK)" },
   { value: "300M+", label: "Units Exported (Footprint)" },
 ];
 
 export const timeline = [
   {
     period: "2025.12 — 2026.11",
-    role: "Venus Product Lead",
+    role: "Product Lead",
     company: "Phantova Technology · Venus",
     description:
-      "Led product definition, user research and cross-functional requirements for Venus, a high-fidelity companion robot.",
+      "Led Venus product definition from user research—including Japan channel visits—through R&D alignment and commercial validation. Defined five interaction scenarios, first-generation scope, hardware/software responsibilities, acceptance criteria, device updates and after-sales cost estimates.",
     tags: ["AI Product", "Hardware", "Go-to-Market"],
   },
   {
     period: "2024.4 — 2025.11",
-    role: "Independent Consultant",
+    role: "Senior Project Manager",
     company: "BCCI / SES / xFusion (Hong Kong)",
     description:
-      "Worked as an independent consultant. At Billion Concept Capital Investment (BCCI), I led coordination of the AI partnership and translated service requirements into technical specifications. At Secure Encryption Storage (SES), I worked on regional sales and channel expansion. xFusion was part of the broader consulting engagement. Managed vendor contracts for compute centers and agent platforms (hardware, cloud, software). Drove market entry into 5 SE Asian countries, helping close a HK$7.5M Malaysian project and coordinate a separate HK$32M five-year framework agreement. Organized brand events in Hong Kong and Kuala Lumpur with 150+ C-level attendees. Coordinated a Hong Kong Science Park application and helped secure a Hong Kong–Shenzhen innovation park tenancy.",
+      "Reported to the CEO across BCCI, SES and xFusion initiatives. As BCCI Project Director, led the Zhipu AI partnership, helped secure Hong Kong’s first government-facing AI agent project, oversaw joint R&D center planning and vendor contracts, and advanced the Hong Kong Science Park application to final approval. As SES Marketing Director, led expansion in Indonesia, Malaysia, Vietnam and Thailand, delivered an HK$7.5M Malaysia project, signed an HK$32M five-year framework agreement, secured a Hong Kong–Shenzhen Innovation and Technology Park lease, and hosted launches for 150+ C-level attendees.",
     tags: ["AI Strategy", "Vendor Management", "Market Expansion", "SE Asia"],
   },
   {
@@ -64,18 +64,18 @@ export const timeline = [
   },
   {
     period: "2019.4 — 2020.2",
-    role: "Senior Procurement Manager",
+    role: "Senior Procurement Manager (Concurrent Engagement)",
     company: "SK Group × McKinsey & Company (Seoul)",
     description:
-      "Worked alongside McKinsey on a strategic sourcing transformation for SK Group. The sourcing program reported a 20% annual cost reduction (KRW 10 billion). My scope covered PCBA, compressors and motors, with US$10–40 million in annual spend per category. Conducted on-site supplier validation and financial audits. Designed negotiation strategies with non-price levers (payment terms, capacity guarantees).",
+      "From April 2019 to February 2020, held a concurrent SK Group engagement during my entrepreneurial period in a McKinsey-supported sourcing transformation. Managed PCBA, compressors, BLDC motors, air filters, massage chairs and die-cast parts, with US$10–40M annual spend per category. Identified 100+ savings opportunities and supported a program that cut annual costs by 20%, with KRW 10B in cumulative savings. Led supplier validation and financial audits, and negotiated payment terms and supply stability.",
     tags: ["Strategic Sourcing", "Negotiation", "Supplier Audit", "Consulting"],
   },
   {
-    period: "2018.3 — 2019.4",
+    period: "2018.3 — 2020.2",
     role: "Founder",
     company: "Intelove (Shanghai)",
     description:
-      "Founded an AI-driven interactive consumer product company. Won 1st place in a Shanghai startup competition. Secured a patent for an interactive MR (mixed reality) platform combining physical devices with immersive digital content. Built and managed investor relations and a cross-functional team.",
+      "Founded an AI-enabled interactive consumer products company across the US, Taiwan, and mainland China, while undertaking a concurrent SK Group engagement during 2019–2020. Won first place in a Shanghai startup competition, built a cross-functional hardware, software and content team, and developed direct-to-consumer and OEM/ODM licensing strategies. Developed a HipMotion product with real-time motion capture and sub-1 ms avatar synchronization; secured Chinese invention and Taiwan utility model patents for mixed-reality technology.",
     tags: ["Entrepreneurship", "AI / MR", "Patent", "Fundraising"],
   },
   {
@@ -91,7 +91,7 @@ export const timeline = [
     role: "Global Procurement Manager",
     company: "Dell Technologies (Shanghai)",
     description:
-      "Managed US$220M+ in annual direct-material spend across 20+ desktop platforms. The 2016 cost-reduction program separately reported 4.99% and US$7.83M in savings. In 2013–2015, reported annual reductions ranged from 1.25% to 2.20%. Led VAVE initiatives: steel thinning ($1.3M), cable optimization ($0.3M), IC reclamation ($1.9M). Recovered $4M in overpayments. Received the Greater China President Award as part of a team (Q4 2015). Also won Q3 2014 Winning Together (SBA), Q1 2015 Bronze (MSI Packaging), Q2 2015 On the Spot (Metal Part Cost Analysis).",
+      "Managed $220M+ in annual spend across 20+ desktop platforms, spanning procurement and supply chain responsibilities. Delivered reported cost reductions of 1.25–2.20% annually in 2013–2015 and 4.99% (US$7.83M) in 2016. Led steel-thinning (US$1.30M), cable optimization (US$0.30M), and IC/MOSFET PPV analysis and recovery (US$1.90M) initiatives. Separately benchmarked supplier logistics charges, identified an approximately US$4M gap, and recovered it through negotiation. On the supply-chain side, built inventory tracking and shortage alerts, exceeded the 1.2-day annual STBL target, standardized continuity-of-supply practices, and scored key supplier KPIs with SQE. Received the Greater China President’s Award for the top annual cost-saving contribution.",
     tags: ["Direct Materials", "VAVE", "Cost Reduction", "President's Award"],
   },
   {
@@ -99,7 +99,7 @@ export const timeline = [
     role: "Supply Chain Manager",
     company: "Delta Electronics (Thailand)",
     description:
-      "Led a 5-person team managing cables, PCBs, packaging, plastics, and hardware. Achieved 9.03% cost reduction in 2012 ($3.13M savings on $34.71M total). Introduced new vendors: sheet metal (10–50% savings), cable (50% lead-time reduction + 10% cost). Implemented new welding wire/material saving 45% ($22K–70K/month). Packaging optimization saved 21% of carton costs.",
+      "Led a 5-person team managing cables, PCBs, packaging, plastics, and hardware. Achieved 9.03% cost reduction in 2012 ($3.13M savings on $34.71M total). Introduced new vendors: sheet material (10–50% savings), steel lead time reduced 25%, and cable lead time halved with 10% lower cost. Reduced welding wire and electrode costs by 45% ($22K–70K/month). Packaging improvements were projected to cut carton costs by 21%.",
     tags: ["Sourcing", "Cost Savings", "Vendor Development"],
   },
   {
@@ -107,7 +107,7 @@ export const timeline = [
     role: "Project Procurement Manager",
     company: "Electrolux Asia Sourcing Center",
     description:
-      "Coordinated engineering and suppliers from design and tooling through production. Delivered 40,000 water heaters ($4.8M revenue) and 30,000 air coolers ($1.34M revenue) to Brazil — $6.14M total in 2011. Led an automation project integrating price tracking, logistics, quality audit, accounting, and reporting — cutting process time from 22 days to 7 days (60%+ improvement). Increased global purchasing coverage from 60% to 80%+.",
+      "Coordinated engineering and suppliers from design and tooling through production. Delivered 40,000 water heaters ($4.8M revenue) and 30,000 air coolers ($1.34M revenue) to Brazil — $6.14M total in 2011. Automated workflows across price tracking, logistics, quality audits, accounting and reporting, cutting cycle time from 22 days to 7. Stabilized Australian barbecue prices during the financial crisis to avoid a potential US$100K loss; alternative sourcing later saved US$64K across barbecue products and Chinese sterilizer cabinets. Increased global purchasing coverage from 60% to over 80%.",
     tags: ["Project Management", "Automation", "Global Sourcing"],
   },
   {
@@ -174,7 +174,7 @@ export const projects = [
     title: "SE Asia Market Expansion",
     period: "2024 — 2025 · SES",
     summary:
-      "Led rapid go-to-market across 5 Southeast Asian countries (Indonesia, Malaysia, Vietnam, Thailand, Singapore). Built cross-functional sales, marketing, and technical support teams.",
+      "Executed go-to-market across Indonesia, Malaysia, Vietnam and Thailand, building localized sales, marketing and technical support teams.",
     highlights: [
       "Closed HK$7.5M project in Malaysia",
       "Signed HK$32M five-year framework agreement",
@@ -184,13 +184,13 @@ export const projects = [
     tags: ["Market Entry", "B2B Sales", "Brand Strategy"],
   },
   {
-    title: "₩10B Annual Cost Reduction",
-    period: "2019 · SK Group × McKinsey",
+    title: "20% Sourcing Cost Reduction · ₩10B Cumulative Savings",
+    period: "2019 — 2020 · SK Group × McKinsey (concurrent with Intelove)",
     summary:
-      "Worked alongside McKinsey on strategic sourcing for SK Group across PCBA, compressors, BLDC motors, die-casting, and mechanical parts.",
+      "During my entrepreneurial period, supported McKinsey’s strategic sourcing transformation at SK Group across PCBA, compressors, BLDC motors, air filters, massage chairs and die-cast parts.",
     highlights: [
-      "Achieved 20% annual cost reduction totaling ₩10B KRW",
-      "Managed $10–40M annual spend per category with 20–30% savings targets",
+      "Identified 100+ savings opportunities; the sourcing program reported 20% annual cost reduction and ₩10B KRW cumulative savings",
+      "Managed US$10–40M annual spend per category with 20–30% savings targets",
       "Conducted on-site supplier validation and financial audits per SK Magic criteria",
       "Designed negotiation strategies using non-price levers beyond volume consolidation",
     ],
@@ -203,9 +203,9 @@ export const projects = [
       "Managed $220M+ annual direct-material spend across 20+ desktop platforms. Received Greater China President Award for #1 cost reduction contribution.",
     highlights: [
       "2016: 4.99% cost reduction = $7.83M USD saved",
-      "VAVE: steel thinning $1.3M, cable $0.3M, IC reclamation $1.9M",
-      "Recovered $4M in supplier overpayments",
-      "Greater China President Award (Q4 2015) + 3 quarterly awards",
+      "Key initiatives: steel thinning US$1.30M, cable optimization US$0.30M, and IC/MOSFET PPV analysis and recovery US$1.90M",
+      "Negotiated recovery of an approximately US$4M gap identified by benchmarking supplier logistics charges",
+      "Greater China President’s Award (2016) + 3 quarterly awards",
     ],
     tags: ["Direct Materials", "VAVE", "President's Award"],
   },
@@ -251,8 +251,8 @@ export const awards = [
   {
     title: "Greater China President Award",
     org: "Dell",
-    year: "2015 Q4",
-    note: "Team award",
+    year: "2016",
+    note: "Top annual cost-saving contribution in Greater China",
   },
   {
     title: "On the Spot Award — Metal Part Cost Analysis",

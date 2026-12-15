@@ -52,8 +52,8 @@ export const caseVisuals: Record<string, CaseVisual> = {
         "US$0.3M"
       ],
       [
-        "IC reclamation",
-        "Recover value from existing components",
+        "IC/MOSFET PPV analysis",
+        "Analyze price variance and recover value",
         "US$1.9M"
       ]
     ],
@@ -68,8 +68,8 @@ export const caseVisuals: Record<string, CaseVisual> = {
     ],
     "rows": [
       [
-        "Supplier Billing Accuracy",
-        "Overpayments to a manufacturing partner",
+        "Logistics charge benchmarking",
+        "Gap between actual logistics costs and supplier charges",
         "US$4M recovered"
       ],
       [
@@ -78,7 +78,7 @@ export const caseVisuals: Record<string, CaseVisual> = {
         "US$7.83M in cost savings"
       ]
     ],
-    "caption": "The recovery and cost-saving figures describe distinct work."
+    "caption": "The logistics recovery and 2016 cost-saving figures describe separate results."
   },
   "delta-supplier-strategy": {
     "title": "What influenced cable order allocation",
